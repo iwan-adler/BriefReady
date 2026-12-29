@@ -1,0 +1,192 @@
+
+{
+  "dataset_version": "1.0",
+  "project": "BriefReady",
+  "test_cases": [
+    {
+      "id": "BR001",
+      "category": "partially_clear_request",
+      "client_message": "Hey! I need a website for my bakery. It should have a homepage and a page showing our cakes. I can send the photos later. Would be great if we can finish it sometime next month.",
+      "expected_output": {
+        "pages": {
+          "status": "confirmed",
+          "value": ["Homepage", "Cakes page"],
+          "evidence": ["homepage", "a page showing our cakes"]
+        },
+        "features": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "content_owner": {
+          "status": "unclear",
+          "value": "Client supplies photos; text owner unspecified",
+          "evidence": ["I can send the photos later"]
+        },
+        "timeline": {
+          "status": "unclear",
+          "value": "Sometime next month",
+          "evidence": ["sometime next month"]
+        },
+        "revision_cap": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "definition_of_done": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "BR002",
+      "category": "mostly_clear_request",
+      "client_message": "Hello, I'm Riya Test (riya@example.com). I want a 4-page site for my yoga studio: Home, Classes, About and Contact. It should go live by 15 February. I'll provide all text and photos.",
+      "expected_output": {
+        "pages": {
+          "status": "confirmed",
+          "value": ["Home", "Classes", "About", "Contact"],
+          "evidence": ["4-page site", "Home, Classes, About and Contact"]
+        },
+        "features": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "content_owner": {
+          "status": "confirmed",
+          "value": "Client",
+          "evidence": ["I'll provide all text and photos"]
+        },
+        "timeline": {
+          "status": "unclear",
+          "value": "15 February; year not specified",
+          "evidence": ["by 15 February"]
+        },
+        "revision_cap": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "definition_of_done": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "BR003",
+      "category": "very_vague_request",
+      "client_message": "bro can u make something like a shop online, not too big. few changes here n there is fine right?",
+      "expected_output": {
+        "pages": {
+          "status": "unclear",
+          "value": "Small, page count not given",
+          "evidence": ["not too big"]
+        },
+        "features": {
+          "status": "unclear",
+          "value": "Some kind of online shop",
+          "evidence": ["something like a shop online"]
+        },
+        "content_owner": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "timeline": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "revision_cap": {
+          "status": "unclear",
+          "value": "A few changes",
+          "evidence": ["few changes here n there"]
+        },
+        "definition_of_done": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "BR004",
+      "category": "partially_clear_request",
+      "client_message": "We need our portfolio website redesigned. Keep it modern and classy. 2 rounds of revisions. Need it before the event.",
+      "expected_output": {
+        "pages": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "features": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "content_owner": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "timeline": {
+          "status": "unclear",
+          "value": "Before an event with no date",
+          "evidence": ["before the event"]
+        },
+        "revision_cap": {
+          "status": "confirmed",
+          "value": "2 rounds",
+          "evidence": ["2 rounds of revisions"]
+        },
+        "definition_of_done": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        }
+      }
+    },
+    {
+      "id": "BR005",
+      "category": "partially_clear_request",
+      "client_message": "Need a simple landing page with a contact form. Budget we'll discuss. You handle the content. Done when my partner approves it.",
+      "expected_output": {
+        "pages": {
+          "status": "confirmed",
+          "value": ["Landing page"],
+          "evidence": ["landing page"]
+        },
+        "features": {
+          "status": "confirmed",
+          "value": ["Contact form"],
+          "evidence": ["contact form"]
+        },
+        "content_owner": {
+          "status": "confirmed",
+          "value": "Freelancer",
+          "evidence": ["You handle the content"]
+        },
+        "timeline": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "revision_cap": {
+          "status": "missing",
+          "value": null,
+          "evidence": []
+        },
+        "definition_of_done": {
+          "status": "unclear",
+          "value": "Partner approval; no criteria given",
+          "evidence": ["Done when my partner approves it"]
+        }
+      }
+    }
+  ]
+}
